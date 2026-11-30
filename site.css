@@ -246,4 +246,5 @@ footer .wrap span:last-child a+a{margin-left:16px}
 /* SaaS images, 30 Nov 2026 */
 .pic{width:100%;max-width:420px;height:auto;border-radius:22px;display:block}
 .about-pic{padding-block:0}
-.about-pic .path-fig{margin:0;background:#fff}
+.about-pic .path-fig{margin:0 auto;max-width:820px;background:#fff}
+.hero .stage .chip{bottom:auto;top:22px}
