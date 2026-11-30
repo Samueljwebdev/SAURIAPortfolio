@@ -242,3 +242,8 @@ footer .wrap span:last-child a+a{margin-left:16px}
 .hero-about .wrap{grid-template-columns:1.2fr .8fr}
 .about-stage img{width:100%;height:auto;border-radius:22px;display:block;box-shadow:0 30px 60px -30px rgba(10,20,90,.55)}
 @media (max-width:940px){.hero-about .wrap{grid-template-columns:1fr}.about-stage{max-width:420px}.how-head{grid-template-columns:1fr}.how-head img{max-width:260px}}
+
+/* SaaS images, 30 Nov 2026 */
+.pic{width:100%;max-width:420px;height:auto;border-radius:22px;display:block}
+.about-pic{padding-block:0}
+.about-pic .path-fig{margin:0;background:#fff}
