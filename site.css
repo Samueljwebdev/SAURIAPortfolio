@@ -257,3 +257,5 @@ footer .wrap span:last-child a+a{margin-left:16px}
 .sent-links a,.sent-links button{font:inherit;font-weight:700;font-size:14px;background:var(--blue);color:#fff;border:0;border-radius:9px;padding:9px 14px;cursor:pointer;text-decoration:none}
 .upfront{background:var(--page);border-left:4px solid var(--orange);border-radius:10px;padding:12px 14px;margin:0;font-size:15px}
 .us-price{margin:-8px 0 0}
+
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
