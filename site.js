@@ -22,7 +22,7 @@ vid.addEventListener('ended',function(){track('video_finished')});
 }
 
 var form=document.getElementById('checkForm');
-var COPY={'Trial Teardown':['Book my Teardown','Where to send the invoice and teardown'],'Three free fixes':['Send me three fixes','Where to send the fixes'],'Full Growth':['Ask about a place','Where I should reply'],'Diagnostic':['Ask about a Diagnostic','Where I should reply']};
+var COPY={'Trial Teardown':['Book my Teardown','Where to send the invoice and teardown'],'Three free fixes':['Send me three fixes','Where to send the fixes'],'Full Growth':['Ask about Full Growth','Where I should reply'],'Diagnostic':['Ask about a Diagnostic','Where I should reply']};
 function setCopy(){if(!form)return;var c=COPY[form.want.value];if(!c)return;var b=document.getElementById('sendBtn'),l=document.getElementById('emailLabel');if(b)b.firstChild.nodeValue=c[0]+' ';if(l)l.textContent=c[1]}
 if(form){form.addEventListener('change',setCopy);document.querySelectorAll('[data-pick]').forEach(function(el){el.addEventListener('click',setCopy)})}
 if(form)form.addEventListener('submit',function(e){
