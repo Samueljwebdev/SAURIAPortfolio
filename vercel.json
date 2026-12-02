@@ -44,5 +44,27 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/hi",
+      "destination": "/?utm_source=email&utm_medium=cold&utm_campaign=signature",
+      "permanent": false
+    },
+    {
+      "source": "/x",
+      "destination": "/?utm_source=x&utm_medium=social&utm_campaign=bio",
+      "permanent": false
+    },
+    {
+      "source": "/ig",
+      "destination": "/?utm_source=instagram&utm_medium=social&utm_campaign=bio",
+      "permanent": false
+    },
+    {
+      "source": "/in",
+      "destination": "/?utm_source=linkedin&utm_medium=social&utm_campaign=profile",
+      "permanent": false
+    }
   ]
 }
