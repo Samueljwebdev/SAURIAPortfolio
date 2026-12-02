@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SAURIA Studio | Growth for UK B2B SaaS, from first visit to renewal</title>
+<title>SAURIA Studio | Growth for B2B SaaS, from first visit to renewal</title>
 <meta name="description" content="SAURIA looks after how your SaaS is found, how signups and demos become paying customers, and how customers stay. One priority a month, counted honestly. Run by Sam Thorpe, Christchurch, Dorset.">
 <link rel="canonical" href="https://sauria.studio/">
 <meta name="theme-color" content="#2448FF">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sauria.studio/">
 <meta property="og:title" content="SAURIA Studio | Your entire growth department. Without the overhead.">
-<meta property="og:description" content="Growth for UK B2B SaaS: found, signups turned into paying customers, customers kept. One priority a month, counted honestly.">
+<meta property="og:description" content="Growth for UK and US B2B SaaS: found, signups turned into paying customers, customers kept. One priority a month, counted honestly.">
 <meta property="og:image" content="https://sauria.studio/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232448FF'/%3E%3Cg fill='%23FF7A32'%3E%3Crect x='27' y='10' width='10' height='44' rx='3'/%3E%3Crect x='27' y='10' width='10' height='44' rx='3' transform='rotate(60 32 32)'/%3E%3Crect x='27' y='10' width='10' height='44' rx='3' transform='rotate(120 32 32)'/%3E%3C/g%3E%3C/svg%3E">
@@ -27,16 +27,23 @@
       "url": "https://sauria.studio/",
       "email": "hello@sauria.studio",
       "image": "https://sauria.studio/og.jpg",
-      "description": "Growth for UK B2B SaaS companies: being found, turning signups and demo requests into paying customers, and keeping them. One priority a month, with the result counted.",
+      "description": "Growth for UK and US B2B SaaS companies: being found, turning signups and demo requests into paying customers, and keeping them. One priority a month, with the result counted.",
       "founder": { "@type": "Person", "name": "Sam Thorpe", "url": "https://sauria.studio/about", "sameAs": ["https://www.linkedin.com/in/sam-t-0b61a6148/", "https://x.com/Samuelj_thorpe"] },
       "sameAs": ["https://www.instagram.com/sauria.ai/", "https://www.linkedin.com/in/sam-t-0b61a6148/", "https://x.com/Samuelj_thorpe"],
       "address": { "@type": "PostalAddress", "addressLocality": "Christchurch", "addressRegion": "Dorset", "addressCountry": "GB" },
-      "areaServed": { "@type": "Country", "name": "United Kingdom" },
+      "areaServed": [{ "@type": "Country", "name": "United Kingdom" }, { "@type": "Country", "name": "United States" }],
       "priceRange": "£££",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "SAURIA services",
         "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Trial Teardown",
+            "price": "295",
+            "priceCurrency": "GBP",
+            "itemOffered": { "@type": "Service", "name": "Trial Teardown", "description": "Sam signs up to a SaaS trial as a new user, records every email, prompt and human touch over 7 days, and sends a written teardown with 10 ranked fixes within 48 hours of day 7. Credited in full against the Diagnostic or Full Growth if booked within 30 days." }
+          },
           {
             "@type": "Offer",
             "name": "Full Growth",
@@ -77,21 +84,21 @@
 
 <nav class="nav" aria-label="Main"><div class="wrap">
   <a class="logo" href="/" aria-label="SAURIA Studio, home">SAURIA<small>STUDIO</small></a>
-  <div class="links"><a href="#growth">Full Growth</a><a href="#proof">Results</a><a href="#how">How it runs</a><a href="#diagnostic">Diagnostic</a><a href="/about">About</a></div>
-  <a class="btn btn-blue btn-sm" href="#start" data-track="cta_nav">Get three free fixes</a>
+  <div class="links"><a href="#teardown">Trial Teardown</a><a href="#growth">Full Growth</a><a href="#proof">Results</a><a href="#how">How it runs</a><a href="#diagnostic">Diagnostic</a><a href="/about">About</a></div>
+  <a class="btn btn-blue btn-sm" href="#teardown" data-track="cta_nav">Book a Teardown</a>
 </div></nav>
 
 <main id="main">
 <header class="hero" id="top"><div class="wrap">
   <div>
-    <p class="label c-lilac">Growth for UK B2B SaaS</p>
+    <p class="label c-lilac">Growth for UK and US B2B SaaS</p>
     <h1>Your entire growth department. <em>Without the overhead.</em></h1>
     <p class="sub">Strategy. Marketing. Customer acquisition. Sales conversion. Retention.</p>
     <div class="ctas">
-      <a class="btn btn-orange" href="#start" data-track="cta_hero_check">Get three free fixes <span aria-hidden="true">&rarr;</span></a>
-      <a class="btn btn-ghost" href="#price" data-track="cta_hero_price">See what it costs</a>
+      <a class="btn btn-orange" href="#teardown" data-track="cta_hero_teardown">Book a Trial Teardown, &pound;295 <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn btn-ghost" href="#start" data-track="cta_hero_check" data-pick="Three free fixes">Or get three free fixes</a>
     </div>
-    <p class="meta">Sam Thorpe / Christchurch, Dorset / Working UK-wide</p>
+    <p class="meta">Sam Thorpe / Christchurch, Dorset / Working with UK and US teams</p>
   </div>
   <div class="stage">
     <div class="ast" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -104,7 +111,7 @@
   <div><b>1</b><span>agreed priority a month, done in full</span></div>
   <div><b>+111%</b><span>search visitors, year on year, for one UK retailer</span></div>
   <div><b>16 &rarr; 42</b><span>orders from search in the same month</span></div>
-  <div><b>&pound;750</b><span>Diagnostic, credited in full if you go monthly within 30 days</span></div>
+  <div><b>&pound;295</b><span>Trial Teardown: 10 written fixes, 48 hours after day 7</span></div>
 </div></section>
 
 <section class="method" id="growth"><div class="wrap">
@@ -165,6 +172,27 @@
       <source src="/explainer-saas.mp4" type="video/mp4">
     </video>
     <button class="play" id="playBtn" aria-label="Play the film"><span></span></button>
+  </div>
+</div></section>
+
+<section class="teardown" id="teardown"><div class="wrap offer-grid">
+  <div class="offer-copy rv">
+    <p class="label c-blue">Start here</p>
+    <h2>Your trial, seen from the outside.</h2>
+    <p class="lede">I sign up to your product as a new user, under my own name, and record everything your trial does over the first 7 days: every email, every in-app prompt, every human touch, and every silence. Within 48 hours of day 7 you get a written teardown with 10 fixes, ranked by what I would change first.</p>
+    <img class="pic" src="/img/desk.webp" width="900" height="1125" loading="lazy" alt="Paper workbench with an open notebook, a stack of envelopes, an orange telephone and a blue mug">
+    <p class="small">I sign up openly as SAURIA and never pose as a buyer. If your product has no trial or free plan, the Diagnostic below covers the same ground through your demo process.</p>
+  </div>
+  <div class="card rv">
+    <span class="pill label">Fixed price</span>
+    <div class="price"><strong>&pound;295</strong><s class="alt">$375 in the US</s></div>
+    <div class="terms">
+      <div><b>Day 0</b>I sign up as a new user, openly</div>
+      <div><b>Days 1 to 7</b>Every email, prompt and touch recorded</div>
+      <div><b>Within 48 hours</b>A written teardown with 10 ranked fixes</div>
+      <div><b>Credit</b>The full fee comes off the Diagnostic or Full Growth if you book within 30 days</div>
+    </div>
+    <a class="btn btn-orange self-start" href="#start" data-track="cta_teardown" data-pick="Trial Teardown">Book a Trial Teardown <span aria-hidden="true">&rarr;</span></a>
   </div>
 </div></section>
 
@@ -253,13 +281,14 @@
   <div class="about-copy rv">
     <p class="label c-blue">Who you deal with</p>
     <h2>One person, start to finish.</h2>
-    <p>I'm Sam Thorpe. I run SAURIA on my own from Christchurch in Dorset and work with B2B SaaS companies anywhere in the UK.</p>
+    <p>I'm Sam Thorpe. I run SAURIA on my own from Christchurch in Dorset and work with B2B SaaS companies in the UK and the US.</p>
     <p>Most of my working life has been spent selling: new business, membership sales, recruitment research, and today I run sales for a UK manufacturer. That is why Full Growth does not stop at the signup.</p>
     <p><a class="btn btn-ghost-dark self-start" href="/about" data-track="about_link">Read more about me <span aria-hidden="true">&rarr;</span></a></p>
     <p class="sig">Sam Thorpe<br><a href="mailto:hello@sauria.studio" data-track="email_about">hello@sauria.studio</a></p>
   </div>
   <div class="rv">
-    <details open><summary>What does Full Growth actually include?</summary><p>Month one is a diagnosis: I learn the product, talk to you and a few customers, go through signup and onboarding as a new user would, read your pricing page and reviews, and check what is counted today. You get a short audit and a 90-day plan. After that, one agreed priority a month, done in full, a short weekly check-in and a one-page report every month.</p></details>
+    <details open><summary>What happens after I book a Trial Teardown?</summary><p>I reply the same working day with an invoice. Once it is paid I sign up that day, as a new user under my own name, and record the next 7 days. You get the written teardown within 48 hours of day 7. Nothing in your product changes and I contact none of your users.</p></details>
+    <details><summary>What does Full Growth actually include?</summary><p>Month one is a diagnosis: I learn the product, talk to you and a few customers, go through signup and onboarding as a new user would, read your pricing page and reviews, and check what is counted today. You get a short audit and a 90-day plan. After that, one agreed priority a month, done in full, a short weekly check-in and a one-page report every month.</p></details>
     <details><summary>Why three months minimum?</summary><p>Month one is spent understanding the business and setting up the counting. Months two and three are where the first changes show up in the numbers. After three months it is 30 days' notice.</p></details>
     <details><summary>What if the numbers do not move?</summary><p>I cannot promise a number of signups or paying customers, because I do not control your product, your pricing or your market. I promise to do the agreed work and count the result honestly. A bad month is reported as a bad month, with what I think caused it.</p></details>
     <details><summary>Do you run ads?</summary><p>When the numbers justify it. Ads come after signups and paying customers are being counted, and the ad spend is paid by you on top of the fee. Paying for clicks you cannot measure wastes your money.</p></details>
@@ -273,24 +302,29 @@
 <section class="close" id="start"><div class="wrap">
   <div class="ast" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="rv">
-    <h2>Start with three free fixes.</h2>
-    <p class="lede">Send me your website. Within one working day I'll send back three specific things I would fix first in your funnel, free, whether or not we work together. If Full Growth looks like a fit, we talk about it from there.</p>
+    <h2>Tell me where to look.</h2>
+    <p class="lede">Book a Trial Teardown, ask about Full Growth or the Diagnostic, or just send your website for three free fixes. I reply within one working day, whichever you pick.</p>
   </div>
   <form class="form rv" id="checkForm" novalidate>
     <div class="tabs" role="radiogroup" aria-label="What are you after?">
-      <label><input type="radio" name="want" value="Three free fixes" checked><span>Free fixes</span></label>
+      <label><input type="radio" name="want" value="Trial Teardown" checked><span>Trial Teardown</span></label>
+      <label><input type="radio" name="want" value="Three free fixes"><span>Free fixes</span></label>
       <label><input type="radio" name="want" value="Full Growth"><span>Full Growth</span></label>
       <label><input type="radio" name="want" value="Diagnostic"><span>Diagnostic</span></label>
     </div>
     <div class="field"><label for="pageUrl">Your website or page</label><input id="pageUrl" name="url" type="text" inputmode="url" placeholder="yourproduct.com" autocomplete="url" required></div>
-    <div class="field"><label for="email">Where to send the fixes</label><input id="email" name="email" type="email" placeholder="you@yourcompany.com" autocomplete="email" required></div>
-    <button class="btn btn-orange" type="submit">Send me three fixes <span aria-hidden="true">&rarr;</span></button>
+    <div class="field"><label for="email" id="emailLabel">Where to send the invoice and teardown</label><input id="email" name="email" type="email" placeholder="you@yourcompany.com" autocomplete="email" required></div>
+    <button class="btn btn-orange" type="submit" id="sendBtn">Book my Teardown <span aria-hidden="true">&rarr;</span></button>
+    <div class="sent" id="sent" hidden>
+      <p><b>Nearly done.</b> If no email window opened, send it from here. Everything is filled in:</p>
+      <p class="sent-links"><a id="viaGmail" href="#" target="_blank" rel="noopener" data-track="send_gmail">Open in Gmail</a> <a id="viaOutlook" href="#" target="_blank" rel="noopener" data-track="send_outlook">Open in Outlook</a> <button type="button" id="copyMsg" data-track="send_copy">Copy the message</button></p>
+    </div>
     <p class="note" id="note" aria-live="polite">Or email <a href="mailto:hello@sauria.studio" data-track="email_form">hello@sauria.studio</a> directly. I use your details only to reply. <a href="/privacy">Privacy</a></p>
   </form>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>SAURIA Studio, Christchurch, Dorset. Working UK-wide.</span><span><a href="/about">About</a> <a href="/privacy">Privacy</a> <a href="https://www.linkedin.com/in/sam-t-0b61a6148/" rel="me noopener" target="_blank" data-track="social_linkedin">LinkedIn</a> <a href="https://www.instagram.com/sauria.ai/" rel="me noopener" target="_blank" data-track="social_instagram">Instagram</a> <a href="https://x.com/Samuelj_thorpe" rel="me noopener" target="_blank" data-track="social_x">X</a> <a href="mailto:hello@sauria.studio" data-track="email_footer">hello@sauria.studio</a></span></div></footer>
+<footer><div class="wrap"><span>SAURIA Studio, Christchurch, Dorset. Working with UK and US teams.</span><span><a href="/about">About</a> <a href="/privacy">Privacy</a> <a href="https://www.linkedin.com/in/sam-t-0b61a6148/" rel="me noopener" target="_blank" data-track="social_linkedin">LinkedIn</a> <a href="https://www.instagram.com/sauria.ai/" rel="me noopener" target="_blank" data-track="social_instagram">Instagram</a> <a href="https://x.com/Samuelj_thorpe" rel="me noopener" target="_blank" data-track="social_x">X</a> <a href="mailto:hello@sauria.studio" data-track="email_footer">hello@sauria.studio</a></span></div></footer>
 
 <script defer src="/site.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
