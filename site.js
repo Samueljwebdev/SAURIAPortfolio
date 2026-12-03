@@ -1,5 +1,6 @@
 window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
 function track(name,data){try{window.va('event',{name:name,data:data||{}})}catch(e){}}
+var SRC='direct';try{SRC=sessionStorage.getItem('src')||'';if(!SRC){var q=new URLSearchParams(location.search).get('utm_source'),r=document.referrer?new URL(document.referrer).hostname:'';SRC=q||(r&&r!==location.hostname?r:'direct');sessionStorage.setItem('src',SRC)}}catch(e){SRC=SRC||'direct'}
 
 document.querySelectorAll('[data-track]').forEach(function(el){
   el.addEventListener('click',function(){
@@ -33,12 +34,12 @@ if(form)form.addEventListener('submit',function(e){
   if(!/^\S+@\S+\.\S+$/.test(email)){note.textContent='Add an email address so I can send the fixes back.';f.email.focus();return}
   var want=f.want.value;
   track('form_submitted',{form_type:want});
-  var body='Page: '+url+'\nReply to: '+email+'\nI am after: '+want+'\n\nAnything else I should know:\n';
+  var body='Page: '+url+'\nReply to: '+email+'\nI am after: '+want+'\nSource: '+SRC+'\n\nAnything else I should know:\n';
   var to='hello@sauria.studio',sub=want+': '+url;
   if(FORM_KEY&&!f.botcheck.checked){
     var btn=document.getElementById('sendBtn');btn.disabled=true;note.textContent='Sending...';
     fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
-      body:JSON.stringify({access_key:FORM_KEY,subject:sub,from_name:'sauria.studio form',email:email,replyto:email,website:url,offer:want,message:body})})
+      body:JSON.stringify({access_key:FORM_KEY,subject:sub,from_name:'sauria.studio form',email:email,replyto:email,website:url,offer:want,source:SRC,message:body})})
     .then(function(r){return r.json()}).then(function(j){
       if(!j.success)throw 0;
       track('form_sent',{form_type:want});
