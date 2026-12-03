@@ -21,6 +21,15 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://sauria.studio/#website",
+      "url": "https://sauria.studio/",
+      "name": "SAURIA Studio",
+      "alternateName": "SAURIA",
+      "inLanguage": "en-GB",
+      "publisher": { "@id": "https://sauria.studio/#studio" }
+    },
+    {
       "@type": "ProfessionalService",
       "@id": "https://sauria.studio/#studio",
       "name": "SAURIA Studio",
@@ -28,42 +37,140 @@
       "email": "hello@sauria.studio",
       "image": "https://sauria.studio/og.jpg",
       "description": "Growth for UK and US B2B SaaS companies: being found, turning signups and demo requests into paying customers, and keeping them. One priority a month, with the result counted.",
-      "founder": { "@type": "Person", "name": "Sam Thorpe", "url": "https://sauria.studio/about", "sameAs": ["https://www.linkedin.com/in/samthorpeuk/", "https://x.com/Samuelj_thorpe"] },
-      "sameAs": ["https://www.instagram.com/sauria.ai/", "https://www.linkedin.com/in/samthorpeuk/", "https://x.com/Samuelj_thorpe"],
-      "address": { "@type": "PostalAddress", "streetAddress": "Lytchett House, 13 Freeland Park, Wareham Road", "addressLocality": "Poole", "addressRegion": "Dorset", "postalCode": "BH16 6FA", "addressCountry": "GB" },
-      "areaServed": [{ "@type": "Country", "name": "United Kingdom" }, { "@type": "Country", "name": "United States" }],
-      "priceRange": "£££",
+      "knowsAbout": ["B2B SaaS growth marketing", "Trial to paid conversion", "Demo request conversion", "SaaS onboarding", "Search and AI search for SaaS"],
+      "founder": { "@id": "https://sauria.studio/about#sam" },
+      "sameAs": [
+        "https://www.instagram.com/sauria.ai/",
+        "https://www.linkedin.com/in/samthorpeuk/",
+        "https://x.com/Samuelj_thorpe"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Lytchett House, 13 Freeland Park, Wareham Road",
+        "addressLocality": "Poole",
+        "addressRegion": "Dorset",
+        "postalCode": "BH16 6FA",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        { "@type": "Country", "name": "United Kingdom" },
+        { "@type": "Country", "name": "United States" }
+      ],
+      "priceRange": "£295 to £2,500",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "SAURIA services",
         "itemListElement": [
           {
             "@type": "Offer",
-            "name": "Trial Teardown",
+            "@id": "https://sauria.studio/#teardown-gb",
+            "name": "Trial Teardown (UK)",
+            "url": "https://sauria.studio/#teardown",
             "price": "295",
             "priceCurrency": "GBP",
-            "itemOffered": { "@type": "Service", "name": "Trial Teardown", "description": "Sam signs up to a SaaS trial as a new user, records every email, prompt and human touch over 7 days, and sends a written teardown with 10 ranked fixes within 48 hours of day 7. Credited in full against the Diagnostic or Full Growth if booked within 30 days." }
+            "eligibleRegion": { "@type": "Country", "name": "United Kingdom" },
+            "itemOffered": { "@id": "https://sauria.studio/#svc-teardown" }
           },
           {
             "@type": "Offer",
-            "name": "Full Growth",
-            "price": "2500",
-            "priceCurrency": "GBP",
-            "itemOffered": { "@type": "Service", "name": "Full Growth", "description": "Monthly growth marketing: a diagnosis and 90-day plan in month one, then one agreed priority a month, a weekly check-in and a one-page monthly report. Three months minimum." }
+            "@id": "https://sauria.studio/#teardown-us",
+            "name": "Trial Teardown (US)",
+            "url": "https://sauria.studio/#teardown",
+            "price": "375",
+            "priceCurrency": "USD",
+            "eligibleRegion": { "@type": "Country", "name": "United States" },
+            "itemOffered": { "@id": "https://sauria.studio/#svc-teardown" }
           },
           {
             "@type": "Offer",
-            "name": "Growth Diagnostic",
+            "@id": "https://sauria.studio/#diagnostic-gb",
+            "name": "Growth Diagnostic (UK)",
+            "url": "https://sauria.studio/#diagnostic",
             "price": "750",
             "priceCurrency": "GBP",
-            "itemOffered": { "@type": "Service", "name": "Growth Diagnostic", "description": "A one-off review of a SaaS funnel from first visit to renewal, with a written audit and a prioritised 90-day plan. Credited in full against Full Growth if signed within 30 days." }
+            "eligibleRegion": { "@type": "Country", "name": "United Kingdom" },
+            "itemOffered": { "@id": "https://sauria.studio/#svc-diagnostic" }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://sauria.studio/#diagnostic-us",
+            "name": "Growth Diagnostic (US)",
+            "url": "https://sauria.studio/#diagnostic",
+            "price": "950",
+            "priceCurrency": "USD",
+            "eligibleRegion": { "@type": "Country", "name": "United States" },
+            "itemOffered": { "@id": "https://sauria.studio/#svc-diagnostic" }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://sauria.studio/#growth-gb",
+            "name": "Full Growth (UK)",
+            "url": "https://sauria.studio/#price",
+            "priceCurrency": "GBP",
+            "eligibleRegion": { "@type": "Country", "name": "United Kingdom" },
+            "priceSpecification": [
+              { "@type": "UnitPriceSpecification", "name": "Standard rate", "price": "2500", "priceCurrency": "GBP", "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" } },
+              { "@type": "UnitPriceSpecification", "name": "Case-study rate", "price": "1500", "priceCurrency": "GBP", "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" } }
+            ],
+            "itemOffered": { "@id": "https://sauria.studio/#svc-growth" }
+          },
+          {
+            "@type": "Offer",
+            "@id": "https://sauria.studio/#growth-us",
+            "name": "Full Growth (US)",
+            "url": "https://sauria.studio/#price",
+            "priceCurrency": "USD",
+            "eligibleRegion": { "@type": "Country", "name": "United States" },
+            "priceSpecification": [
+              { "@type": "UnitPriceSpecification", "name": "Standard rate", "price": "3200", "priceCurrency": "USD", "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" } },
+              { "@type": "UnitPriceSpecification", "name": "Case-study rate", "price": "1900", "priceCurrency": "USD", "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" } }
+            ],
+            "itemOffered": { "@id": "https://sauria.studio/#svc-growth" }
           }
         ]
       }
     },
     {
+      "@type": "Service",
+      "@id": "https://sauria.studio/#svc-teardown",
+      "name": "Trial Teardown",
+      "provider": { "@id": "https://sauria.studio/#studio" },
+      "serviceType": "SaaS trial and onboarding review",
+      "description": "Sam signs up to a SaaS trial as a new user, records every email, prompt and human touch over 7 days, and sends a written teardown with 10 ranked fixes within 48 hours of day 7. Credited in full against the Diagnostic or Full Growth if booked within 30 days."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sauria.studio/#svc-diagnostic",
+      "name": "Growth Diagnostic",
+      "provider": { "@id": "https://sauria.studio/#studio" },
+      "serviceType": "SaaS funnel audit",
+      "description": "A one-off review of a SaaS funnel from first visit to renewal, with a written audit and a prioritised 90-day plan. Credited in full against Full Growth if signed within 30 days."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://sauria.studio/#svc-growth",
+      "name": "Full Growth",
+      "provider": { "@id": "https://sauria.studio/#studio" },
+      "serviceType": "Monthly growth marketing for B2B SaaS",
+      "description": "Monthly growth marketing: a diagnosis and 90-day plan in month one, then one agreed priority a month, a weekly check-in and a one-page monthly report. Three months minimum."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://sauria.studio/about#sam",
+      "name": "Sam Thorpe",
+      "url": "https://sauria.studio/about",
+      "jobTitle": "Founder, SAURIA Studio",
+      "worksFor": { "@id": "https://sauria.studio/#studio" },
+      "sameAs": [
+        "https://www.linkedin.com/in/samthorpeuk/",
+        "https://x.com/Samuelj_thorpe"
+      ]
+    },
+    {
       "@type": "FAQPage",
+      "@id": "https://sauria.studio/#faq",
       "mainEntity": [
+        { "@type": "Question", "name": "What happens after I book a Trial Teardown?", "acceptedAnswer": { "@type": "Answer", "text": "I reply the same working day with an invoice. Once it is paid I sign up that day, as a new user under my own name, and record the next 7 days. You get the written teardown within 48 hours of day 7. Nothing in your product changes and I contact none of your users." } },
         { "@type": "Question", "name": "What does Full Growth actually include?", "acceptedAnswer": { "@type": "Answer", "text": "Month one is a diagnosis: I learn the product, talk to you and a few customers, go through signup and onboarding as a new user would, read your pricing page and reviews, and check what is counted today. You get a short audit and a 90-day plan. After that, one agreed priority a month, done in full, a short weekly check-in and a one-page report every month." } },
         { "@type": "Question", "name": "Why three months minimum?", "acceptedAnswer": { "@type": "Answer", "text": "Month one is spent understanding the business and setting up the counting. Months two and three are where the first changes show up in the numbers. After three months it is 30 days' notice." } },
         { "@type": "Question", "name": "What if the numbers do not move?", "acceptedAnswer": { "@type": "Answer", "text": "I cannot promise a number of signups or paying customers, because I do not control your product, your pricing or your market. I promise to do the agreed work and count the result honestly. A bad month is reported as a bad month, with what I think caused it." } },
