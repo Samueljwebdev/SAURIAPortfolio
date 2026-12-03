@@ -415,15 +415,15 @@
   </div>
   <form class="form rv" id="checkForm" novalidate>
     <div class="tabs" role="radiogroup" aria-label="What are you after?">
-      <label><input type="radio" name="want" value="Trial Teardown" checked><span>Trial Teardown</span></label>
-      <label><input type="radio" name="want" value="Three free fixes"><span>Free fixes</span></label>
+      <label><input type="radio" name="want" value="Three free fixes" checked><span>Free fixes</span></label>
+      <label><input type="radio" name="want" value="Trial Teardown"><span>Trial Teardown</span></label>
       <label><input type="radio" name="want" value="Full Growth"><span>Full Growth</span></label>
       <label><input type="radio" name="want" value="Diagnostic"><span>Diagnostic</span></label>
     </div>
     <div class="field"><label for="pageUrl">Your website or page</label><input id="pageUrl" name="url" type="text" inputmode="url" placeholder="yourproduct.com" autocomplete="url" required></div>
-    <div class="field"><label for="email" id="emailLabel">Where to send the invoice and teardown</label><input id="email" name="email" type="email" placeholder="you@yourcompany.com" autocomplete="email" required></div>
+    <div class="field"><label for="email" id="emailLabel">Where to send the fixes</label><input id="email" name="email" type="email" placeholder="you@yourcompany.com" autocomplete="email" required></div>
     <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button class="btn btn-orange" type="submit" id="sendBtn">Book my Teardown <span aria-hidden="true">&rarr;</span></button>
+    <button class="btn btn-orange" type="submit" id="sendBtn">Send me three fixes <span aria-hidden="true">&rarr;</span></button>
     <div class="sent" id="sent" hidden>
       <p><b>Nearly done.</b> If no email window opened, send it from here. Everything is filled in:</p>
       <p class="sent-links"><a id="viaGmail" href="#" target="_blank" rel="noopener" data-track="send_gmail">Open in Gmail</a> <a id="viaOutlook" href="#" target="_blank" rel="noopener" data-track="send_outlook">Open in Outlook</a> <button type="button" id="copyMsg" data-track="send_copy">Copy the message</button></p>
