@@ -259,3 +259,20 @@ footer .wrap span:last-child a+a{margin-left:16px}
 .us-price{margin:-8px 0 0}
 
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* Teardown articles (5 Dec 2026) */
+.hero-article .wrap{grid-template-columns:1fr}
+.hero-article h1{max-width:15em;font-size:clamp(40px,5.6vw,76px)}
+.article{background:#fff;padding-block:clamp(48px,6vw,84px)}
+.article .wrap{max-width:780px}
+.article h2{font-size:clamp(26px,2.8vw,36px);margin:44px 0 14px}
+.article p,.article li{font-size:18px;line-height:1.7}
+.article p+p{margin-top:14px}
+.article ul,.article ol{padding-left:22px;margin:14px 0}
+.article li+li{margin-top:8px}
+.article figure{margin:30px 0}
+.article figure img{border:1px solid var(--line);border-radius:14px}
+.article figcaption{color:var(--muted);font-size:14px;margin-top:10px}
+.article .fig-narrow img{max-width:320px}
+.article .callout{background:var(--page);border-left:4px solid var(--orange);border-radius:10px;padding:18px 22px;margin:26px 0}
+.article .meta{color:var(--muted);font-size:15px}
