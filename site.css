@@ -266,6 +266,7 @@ footer .wrap span:last-child a+a{margin-left:16px}
 .article{background:#fff;padding-block:clamp(48px,6vw,84px)}
 .article .wrap{max-width:780px}
 .article h2{font-size:clamp(26px,2.8vw,36px);margin:44px 0 14px}
+.article h3{font-size:20px;margin:26px 0 8px}
 .article p,.article li{font-size:18px;line-height:1.7}
 .article p+p{margin-top:14px}
 .article ul,.article ol{padding-left:22px;margin:14px 0}
