@@ -282,3 +282,4 @@ footer .wrap span:last-child a+a{margin-left:16px}
 .cv-quote{margin:18px 0 4px;padding:18px 22px;background:var(--lilac);border-radius:14px;color:var(--ink)}
 .cv-quote p{margin:0;font-size:19px;line-height:1.45;font-weight:600;color:var(--ink)}
 .cv-quote footer{margin:10px 0 0;padding:0;background:none;color:var(--ink);font-size:15px}
+.teardown .cv-quote{margin:28px 0 0;padding:30px 34px}
