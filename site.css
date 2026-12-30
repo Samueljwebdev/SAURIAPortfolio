@@ -277,3 +277,8 @@ footer .wrap span:last-child a+a{margin-left:16px}
 .article .fig-narrow img{max-width:320px}
 .article .callout{background:var(--page);border-left:4px solid var(--orange);border-radius:10px;padding:18px 22px;margin:26px 0}
 .article .meta{color:var(--muted);font-size:15px}
+
+/* Reference quote on the About page (30 Dec 2026) */
+.cv-quote{margin:18px 0 4px;padding:18px 22px;background:var(--lilac);border-radius:14px;color:var(--ink)}
+.cv-quote p{margin:0;font-size:19px;line-height:1.45;font-weight:600;color:var(--ink)}
+.cv-quote footer{margin:10px 0 0;padding:0;background:none;color:var(--ink);font-size:15px}
